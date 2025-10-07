@@ -1,0 +1,3 @@
+- Today: Made epics, divided epics into stories and tasks
+- Assigned tasks to group members for the requirements for sprint 2
+- Last Week: Discussed roles and the tech stack for the project

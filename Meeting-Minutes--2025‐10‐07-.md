@@ -1,3 +1,0 @@
--Today: Met with the TA, got suggestions about creating documentation and assigned backlog for sprint 2
--Last week: Made epics, stories and tasks
--2 weeks before: Made decisions on tech Stack and group roles

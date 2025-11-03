@@ -1,7 +1,7 @@
 # Meeting Minutes – Innovation Proposal
 
 **Online,**  
-**October 31, 2025, 7:00 p.m.**
+**October 31, 2025, 10:00 a.m.**
 
 ---
 

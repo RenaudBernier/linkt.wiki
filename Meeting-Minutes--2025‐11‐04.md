@@ -24,7 +24,7 @@ The team reviewed all outstanding Sprint 3 requirements to confirm what must be 
 A detailed discussion was held regarding the remaining work required for implementing 2FA. Responsibilities were assigned based on familiarity with the authentication flow and backend API structure. Members agreed to collaborate during integration to ensure a smooth connection between the login system and verification mechanisms.
 
 ### 3. Front-End Fixes and UI Adjustments
-Front-end issues—including responsiveness, visual inconsistencies, and component behavior—were reviewed. Specific fixes were assigned to team members with experience in React and the current component structure. The team agreed to prioritize user-facing components and ensure all pages meet expected design and usability standards before final review.
+Front-end issues including responsiveness, visual inconsistencies, and component behavior—were reviewed. Specific fixes were assigned to team members with experience in React and the current component structure. The team agreed to prioritize user-facing components and ensure all pages meet expected design and usability standards before final review.
 
 ### 4. Deadline Assurance and Workflow Coordination
 The team reaffirmed the deadline for Sprint 3 and aligned expectations for pull requests, code reviews, and final testing sessions. Members committed to increased commun

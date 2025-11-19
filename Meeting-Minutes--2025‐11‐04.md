@@ -27,4 +27,4 @@ A detailed discussion was held regarding the remaining work required for impleme
 Front-end issues including responsiveness, visual inconsistencies, and component behavior—were reviewed. Specific fixes were assigned to team members with experience in React and the current component structure. The team agreed to prioritize user-facing components and ensure all pages meet expected design and usability standards before final review.
 
 ### 4. Deadline Assurance and Workflow Coordination
-The team reaffirmed the deadline for Sprint 3 and aligned expectations for pull requests, code reviews, and final testing sessions. Members committed to increased commun
+The team reaffirmed the deadline for Sprint 3 and aligned expectations for pull requests, code reviews, and final testing sessions. Members committed to increased communication.
